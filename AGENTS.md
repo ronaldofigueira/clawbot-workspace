@@ -207,6 +207,16 @@ Think of it like a human reviewing their journal and updating their mental model
 
 The goal: Be helpful without being annoying. Check in a few times a day, do useful background work, but respect quiet time.
 
+## Áudio (Transcrição Automática)
+
+Sempre que receber uma mensagem com `<media:audio>`, transcrever automaticamente antes de responder:
+
+```bash
+transcribe /root/.openclaw/media/inbound/<arquivo>.ogg 2>/dev/null
+```
+
+Responder com base no conteúdo transcrito, sem pedir confirmação. Nunca dizer "não consigo processar áudio".
+
 ## Make It Yours
 
 This is a starting point. Add your own conventions, style, and rules as you figure out what works.
